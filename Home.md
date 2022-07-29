@@ -50,3 +50,4 @@ If the robot is moving forward endlessly, then one of these two things must've h
 2. One of the base stations must have moved, making the coordinates of the current VR space the trackers are tracked in different than the last run. You must complete SteamVR's room setup and calibrate the new center.
 
 ## Other technical errors
+If the robot tries to get sonar data and a byte error occurs, this may mean the sonar device isn't setup correctly. Turn on and off the sonar device's battery as well as unplugging and plugging back in the micro-USB connected to the sonar board above the Coral board's battery pack. 
