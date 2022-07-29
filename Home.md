@@ -27,7 +27,6 @@ This won't output anything except a line about writing stderr to stdout. However
 Now the robot is running its test! The *Sonar_Pole.py* script can take up to *2-3 hours* to complete, so this may take a while. 
 
 # Errors in the test
-Unfortunately, the robot might do some things on its own during the test so here's a few things to look out for: 
 
 ## Robot is not moving
 If the robot doesn't look like it's moving, take a look at the output of the robot from the `tail -f run.log` command. Look for the following:
@@ -38,6 +37,7 @@ If the output says any of the following, then the robot is still moving. Just in
 
 However, if the above isn't mentioned you see this instead:
 > Please turn on tracker
+
 then the trackers turned off due to being idle for too long. Simply walk up to the robot and turn on both of the trackers.
 
 If the output says nothing or "Move forward to destination...", then the Roomba's battery must be dead. You must charge the Roomba and restart the test.
