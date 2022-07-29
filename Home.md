@@ -5,7 +5,9 @@ Before running the test, make sure you have the following charged:
 - Power bank to power board
 - Roomba robot
 
-Ensure that all of the mentioned components are secured onto the Roomba and turned on. Then, turn on the robot by powering the Coral board using the power bank. Turn on the sonar device's battery as well as connecting the sonar board (located above the power bank) to the 4-port USB hub. **Do not turn on the trackers on the robot yet.** Now we can move onto our computer.
+Ensure that all of the mentioned components are secured onto the Roomba and turned on. Then, turn on the robot by powering the Coral board using the power bank. Turn on the sonar device's battery as well as connecting the sonar board (located above the power bank) to the 4-port USB hub. **Do not turn on the trackers on the robot yet.** 
+
+Follow the next steps to setting up the test on the laptop and Coral board:
 
 1. On the Alienware laptop, start the SteamVR software from the Steam library. Once SteamVR starts, **turn on the VR trackers on the robot**. You should see the trackers pop up in the devices list. 
 
@@ -18,7 +20,8 @@ We can finally start running our test! There are two types of tests that the rob
 - Sonar_Pole.py (default)
 - Sonar_Plant.py
 
-1. You can select which test to run by editing the *run.sh* file on the Coral board and replacing the script to run on the last line. Save and exit.
+Follow the next steps to run test:
+1. Select which test to run by editing the *run.sh* file on the Coral board and replacing the script to run on the last line. Save and exit.
 
 2. To run the test, use the command `nohup bash -u ./run.sh > run.log &`
 
