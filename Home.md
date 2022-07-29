@@ -43,9 +43,9 @@ then the trackers turned off due to being idle for too long. Simply walk up to t
 If the output says nothing or "Move forward to destination...", then the Roomba's battery must be dead. You must charge the Roomba and restart the test.
 
 ## Robot is moving/spinning in a circle
-If the robot is spinning in an endless circle, then one of the trackers on the robot must be off. Simply walk up to the robot and turn on the tracker that is off.
+- Circle: If the robot is spinning in an endless circle, then one of the trackers on the robot must be off. Simply walk up to the robot and turn on the tracker that is off.
 
-If the robot is moving forward endlessly, then one of these two things must've happened:
+- Moving forward: If the robot is moving forward endlessly, then one of these two things must've happened:
 1. The test was run using `bash run.sh` and the laptop disconnected from the Coral board during the test. This means the robot was moving forward and when the laptop disconnected, the test terminated and move forward command was the last command sent to the robot. This is called a **hangup**. We must use `nohup` (no hangup) to avoid this problem
 2. One of the base stations must have moved, making the coordinates of the current VR space the trackers are tracked in different than the last run. You must complete SteamVR's room setup and calibrate the new center.
 
