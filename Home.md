@@ -1,0 +1,36 @@
+# Test Setup
+Before running the test, make sure you have the following charged:
+- SteamVR trackers
+- Sonar battery
+- Power bank to power board
+- Roomba robot
+
+Ensure that all of the mentioned components are secured onto the Roomba and turned on. Then, turn on the robot by powering the Coral board using the power bank. Turn on the sonar device's battery as well as connecting the sonar board (located above the power bank) to the 4-port USB hub. **Do not turn on the trackers on the robot yet.** Now we can move onto our computer.
+
+1. On the Alienware laptop, start the SteamVR software from the Steam library. Once SteamVR starts, **turn on the VR trackers on the robot**. You should see the trackers pop up in the devices list. 
+
+2. Navigate to the vr_code folder `cd Projects/vr_code`. Activate the Anaconda environment *tracking* `conda activate tracking`. Run the VR data server `python3 vr_data_server.py`
+
+3. Open another terminal window and activate the Anaconda environment *alfred* `conda activate alfred`. Log into the Coral board `mdt shell`. Once logged in, navigate to the SonoBono directory `cd SonoBono`
+
+# Running the test
+We can finally start running our test! There are two types of tests that the robot can run:
+- Sonar_Pole.py (default)
+- Sonar_Plant.py
+
+You can select which test to run by editing the *run.sh* file on the Coral board and replacing the script to run on the last line. Save and exit.
+
+To run the test, use the command `nohup bash -u ./run.sh > run.log &`
+
+This won't output anything except a line about writing stderr to stdout. However, this won't show us what the robot is doing. To see this, run the following command: `tail -f run.log`
+
+Now the robot is running its test! The *Sonar_Pole.py* script can take up to *2-3 hours* to complete, so this may take a while. 
+
+# Errors in the test
+Unfortunately, the robot might do some things on its own during the test so here's a few things to look out for: 
+
+## Robot is not moving
+
+## Robot is moving/spinning in a circle
+
+## Other technical errors
