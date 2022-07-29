@@ -36,7 +36,7 @@ If the robot doesn't look like it's moving, take a look at the output of the rob
 If the output says any of the following, then the robot is still moving. Just in much smaller movements than we can see. After a few seconds, the robot will move again.
 
 However, if the above isn't mentioned you see this instead:
-> Please turn on tracker
+- Please turn on tracker
 
 then the trackers turned off due to being idle for too long. Simply walk up to the robot and turn on both of the trackers.
 
