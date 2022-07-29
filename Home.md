@@ -30,7 +30,23 @@ Now the robot is running its test! The *Sonar_Pole.py* script can take up to *2-
 Unfortunately, the robot might do some things on its own during the test so here's a few things to look out for: 
 
 ## Robot is not moving
+If the robot doesn't look like it's moving, take a look at the output of the robot from the `tail -f run.log` command. Look for the following:
+- "Rotate to face destination..."
+- "Rotate to final angle..."
+
+If the output says any of the following, then the robot is still moving. Just in much smaller movements than we can see. After a few seconds, the robot will move again.
+
+However, if the above isn't mentioned you see this instead:
+> Please turn on tracker
+then the trackers turned off due to being idle for too long. Simply walk up to the robot and turn on both of the trackers.
+
+If the output says nothing or "Move forward to destination...", then the Roomba's battery must be dead. You must charge the Roomba and restart the test.
 
 ## Robot is moving/spinning in a circle
+If the robot is spinning in an endless circle, then one of the trackers on the robot must be off. Simply walk up to the robot and turn on the tracker that is off.
+
+If the robot is moving forward endlessly, then one of these two things must've happened:
+1. The test was run using `bash run.sh` and the laptop disconnected from the Coral board during the test. This means the robot was moving forward and when the laptop disconnected, the test terminated and move forward command was the last command sent to the robot. This is called a **hangup**. We must use `nohup` (no hangup) to avoid this problem
+2. One of the base stations must have moved, making the coordinates of the current VR space the trackers are tracked in different than the last run. You must complete SteamVR's room setup and calibrate the new center.
 
 ## Other technical errors
